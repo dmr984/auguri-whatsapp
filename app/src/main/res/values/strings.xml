@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">AuguriWA</string>
+    <string name="accessibility_service_label">AuguriWA - Avanzamento coda WhatsApp</string>
+    <string name="accessibility_service_description">Durante un invio multiplo avviato da AuguriWA, rileva quando tocchi il tasto Invia su WhatsApp e apre automaticamente la chat del contatto successivo nella coda. Non invia mai messaggi senza il tuo tocco e rimane inattivo fuori dalla coda.</string>
+</resources>
